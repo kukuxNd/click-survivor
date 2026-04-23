@@ -1,0 +1,13 @@
+node_modules/
+*.ps1
+*.md
+Dockerfile
+fly.toml
+nginx.conf
+deploy.mjs
+SPEC.md
+TiktokGuide.md
+DeployGuide.md
+install-gh.ps1
+.env
+.git/

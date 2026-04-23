@@ -1,0 +1,25 @@
+app = "click-survivor"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[services]]
+  internal_port = 8080
+
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]
+
+  [[services.ports]]
+    port = 443
+    handlers = ["tls", "http"]
+
+[[machines]]
+  size = "shared-cpu-1x"
+  count = 1
+  auto_destroy = true
+
+[machine]
+  size = "shared-cpu-1x"
+  auto_destroy = true

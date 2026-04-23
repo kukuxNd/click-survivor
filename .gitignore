@@ -1,0 +1,19 @@
+# Built artifacts
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Gradle
+.gradle/
+build/
+app/build/
+app/release/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Logs
+*.log

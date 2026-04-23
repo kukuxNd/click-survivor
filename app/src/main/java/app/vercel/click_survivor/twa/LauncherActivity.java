@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+
 package app.vercel.click_survivor.twa;
 
 import android.content.pm.ActivityInfo;
@@ -20,13 +21,8 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 
-
-
 public class LauncherActivity
         extends com.google.androidbrowserhelper.trusted.LauncherActivity {
-    
-
-    
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -44,11 +40,8 @@ public class LauncherActivity
 
     @Override
     protected Uri getLaunchingUrl() {
-        // Get the original launch Url.
-        Uri uri = super.getLaunchingUrl();
-
-        
-
-        return uri;
+        // Launch from local assets instead of remote URL for offline support.
+        // The game HTML is bundled in app/src/main/assets/
+        return Uri.parse("file:///android_asset/index.html");
     }
 }

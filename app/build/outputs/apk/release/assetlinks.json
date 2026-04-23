@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.click_survivor.twa",
+        "sha256_cert_fingerprints": ["8B:FC:F6:35:31:54:6F:CF:C7:2D:37:72:83:10:3A:80:5A:5E:73:EC:F1:9C:81:0A:C2:CD:ED:81:29:09:54:87"]
+      }
+    }]

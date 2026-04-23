@@ -1,0 +1,10 @@
+*.ps1
+*.js
+*.md
+!SPEC.md
+!README.md
+Dockerfile
+fly.toml
+nginx.conf
+.env
+.env.*
